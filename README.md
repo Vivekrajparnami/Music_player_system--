@@ -21,4 +21,4 @@ The `JAVA PROJECTS` view allows you to manage your dependencies. More details ca
 ### Make sure you have cloned the directly correctly and have jdk15+
 
 ---
-> Feel free to ask
+> Feel free to ask anything or create new issue regarding the project.
